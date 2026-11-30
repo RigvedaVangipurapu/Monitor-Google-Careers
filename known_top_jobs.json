@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Software Engineer III, Full Stack",
-    "Data Center Facilities Technician, Mechanical",
-    "Logistics Operations Manager, Deployments",
-    "Senior Software Engineer, Infrastructure, AI and Infrastructure",
-    "Software Engineer III, Google Cloud Compute Infrastructure"
+    "Electrical Manufacturing Engineer, Platforms Infrastructure Engineering",
+    "Operations Manager, Cloud Supply Chain Services Deployments",
+    "ML Systems Software Engineer, Cloud AI",
+    "Network Implementation Engineer, Network Delivery Implementation",
+    "Senior Software Engineer, Quantum AI"
   ],
   "google_data_engineer": [
     "Data Engineer, Cloud Learning Services",
@@ -13,11 +13,11 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
+    "Financial Analyst, Non-Payroll Strategy and Governance",
     "Technical Program Manager III, Long Haul Planning, Cloud Networking",
     "Transaction Tax Analyst",
     "AI Capabilities and Solutions Program Manager",
-    "Global Threat Analyst",
-    "Associate Principal Analyst, Trust and Safety, RAI Neutrality"
+    "Global Threat Analyst"
   ],
   "google_early_analyst": [
     "Engineering Analyst, Trust and Safety, Payments",
@@ -26,10 +26,10 @@
     "Technical Program Manager I, Data Center Networking, Cloud Network"
   ],
   "google_software_engineer": [
-    "Software Engineer III, Full Stack",
-    "Senior Software Engineer, Infrastructure, AI and Infrastructure",
-    "Software Engineer III, Google Cloud Compute Infrastructure",
-    "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
-    "Senior Software Engineer, Full Stack, WAN Infrastructure"
+    "ML Systems Software Engineer, Cloud AI",
+    "Senior Software Engineer, Quantum AI",
+    "Senior Software Engineer, Mobile, Android",
+    "Software Engineer III, Site Reliability Engineering",
+    "Software Engineer III, Full Stack"
   ]
 }
