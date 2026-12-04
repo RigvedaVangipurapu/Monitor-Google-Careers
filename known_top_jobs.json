@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Executive Insights and Reporting Lead, Office of the VP, Google Cloud Consulting",
-    "Data Center Technician, Machine Maintenance (Third Shift)",
-    "Field Sales Representative II, Startups, Growth, Cloud",
-    "Software Engineer III, Workspace Device Security",
-    "Platform Customer Engineer, SMB, Google Cloud"
+    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
+    "Program Manager II, Supply Chain Procurement, Google Data Center",
+    "Program Manager III, Supply Planning, Cloud Supply Chain",
+    "Technical Program Manager III, Change Governance, Google Data Centers",
+    "Data Center Technician"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -13,24 +13,24 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Technical Program Manager, Digital Delivery and BIM Strategy",
-    "Accessibility Analyst III, Google Education",
-    "Technical Program Manager, Antigravity Product and Partner Programs",
-    "Technical Program Manager III, Technical Infrastructure, Cloud Systems",
-    "Senior Engineering Analyst, Cloud AI Abuse and Security"
+    "Program Manager II, Supply Chain Procurement, Google Data Center",
+    "Program Manager III, Supply Planning, Cloud Supply Chain",
+    "Technical Program Manager III, Change Governance, Google Data Centers",
+    "Technical Program Manager III, Network Infrastructure Planning, Google Cloud",
+    "Technical Program Manager, Partner Engineering, YouTube"
   ],
   "google_early_analyst": [
+    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
     "Technical Program Manager I, Data Center Software Integration, Cloud Networking",
     "Strategy and Operations Analyst",
     "Engineering Analyst, Trust and Safety, Payments",
-    "Marketing Data Analyst, Global Partnerships",
-    "Technical Program Manager I, Data Center Networking, Cloud Network"
+    "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Software Engineer III, Workspace Device Security",
-    "Technical Program Manager III, Technical Infrastructure, Cloud Systems",
+    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
+    "Software Engineer III, Infrastructure, Google Distributed Cloud",
+    "Software Engineer III, AI/ML GenAI, Google Cloud AI",
     "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
-    "Software Engineer III, Infrastructure, Google Cloud Platforms",
-    "Senior Software Engineer, Infrastructure, AI and Infrastructure"
+    "Senior Software Engineer, AI/ML GenAI, Google Workspace"
   ]
 }
