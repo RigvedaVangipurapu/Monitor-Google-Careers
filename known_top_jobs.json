@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
-    "Program Manager II, Supply Chain Procurement, Google Data Center",
-    "Program Manager III, Supply Planning, Cloud Supply Chain",
-    "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Data Center Technician"
+    "Technical Program Manager II, Data and Technology, Global Sustainability",
+    "Software Engineer, Core Query Optimization",
+    "Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices",
+    "Senior Design Verification Engineer, Cloud TPU",
+    "Senior Associate, Brand Deals Growth Strategy, Analytics, YouTube"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -13,11 +13,11 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
+    "Technical Program Manager II, Data and Technology, Global Sustainability",
+    "Technical Program Manager II, Colocation Infrastructure, Cloud Networking",
     "Program Manager II, Supply Chain Procurement, Google Data Center",
     "Program Manager III, Supply Planning, Cloud Supply Chain",
-    "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Technical Program Manager III, Network Infrastructure Planning, Google Cloud",
-    "Technical Program Manager, Partner Engineering, YouTube"
+    "Technical Program Manager III, Change Governance, Google Data Centers"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -27,10 +27,10 @@
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
-    "Software Engineer III, Infrastructure, Google Distributed Cloud",
-    "Software Engineer III, AI/ML GenAI, Google Cloud AI",
-    "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
-    "Senior Software Engineer, AI/ML GenAI, Google Workspace"
+    "Software Engineer, Core Query Optimization",
+    "Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices",
+    "Senior Software Engineer, Network Platform Security",
+    "Senior Software Engineer, Infrastructure, AI and Infrastructure",
+    "Software Engineer III, BigQuery BigSearch"
   ]
 }
