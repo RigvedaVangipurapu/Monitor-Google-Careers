@@ -1,23 +1,22 @@
 {
   "google_data": [
-    "Data Center Technician II (Weekend Shift)",
-    "Technical Program Manager II, Enterprise Networking, Google Finance",
-    "Solutions Engineer, Chrome Scaled Solutions, gUP Chrome and Web Ecosystem, gTech",
-    "Cloud Workforce Planning Analyst",
-    "Data Cloud Sales Specialist II, Google Cloud"
+    "Senior Software Engineer, Site Reliability Engineering",
+    "Senior Software Engineer",
+    "Senior Software Engineer, Infrastructure, YouTube",
+    "Data Center Technician III",
+    "Global Strategy and Operations Associate, YouTube Marketing"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
     "Senior Data Engineer, RT&amp;S Data Engineering, Tech and Data Enablement (English)",
-    "Senior Data Engineer, Taxonomy, AI Data Modeling, MLOps, YouTube Business",
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Technical Program Manager II, Enterprise Networking, Google Finance",
-    "Cloud Workforce Planning Analyst",
-    "Technical Program Manager, AI Enablement, Regional Portfolio Planning",
-    "Technical Program Manager III, Workspace Monetization, Google Workspace",
-    "Technical Program Manager III, Software Engineering, Platforms and Devices"
+    "Senior Finance Analyst, Cloud Finance Optimization",
+    "Technical Program Manager III, Fiber Construction, Cloud Networking",
+    "Technical Program Manager III, Change Governance, Google Data Centers",
+    "Technical Program Manager III, Software Engineering, Geo",
+    "Technical Program Manager III, AI Transformation, Google Cloud"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -27,10 +26,10 @@
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Software Engineer III, Infrastructure, Google Cloud Networking",
-    "Senior Software Engineer, AI/ML GenAI, Google Ads",
-    "Software Engineer III, Infrastructure, Search",
-    "Software Engineer, Core Query Optimization",
-    "Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices"
+    "Senior Software Engineer, Site Reliability Engineering",
+    "Senior Software Engineer",
+    "Senior Software Engineer, Infrastructure, YouTube",
+    "Senior Software Engineer, Engineering Productivity, Google Cloud Business Platform",
+    "Software Engineer III, AI/ML GenAI, Google Workspace"
   ]
 }
