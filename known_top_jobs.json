@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Senior Software Engineer, Site Reliability Engineering",
-    "Senior Software Engineer",
-    "Senior Software Engineer, Infrastructure, YouTube",
-    "Data Center Technician III",
-    "Global Strategy and Operations Associate, YouTube Marketing"
+    "Technical Program Manager III, Site Reliability Engineering, Google Cloud",
+    "Technical Program Manager II, Capacity and Constraints Management, Google Data Center",
+    "Senior Data Scientist, Product, Ads Sellside",
+    "Program Manager III, Process Design and Optimization, Customer Cloud Logistics",
+    "Senior Software Engineer, XProf SOC Architect, Performance"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,11 +12,11 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Senior Finance Analyst, Cloud Finance Optimization",
-    "Technical Program Manager III, Fiber Construction, Cloud Networking",
-    "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Technical Program Manager III, Software Engineering, Geo",
-    "Technical Program Manager III, AI Transformation, Google Cloud"
+    "Technical Program Manager III, Site Reliability Engineering, Google Cloud",
+    "Technical Program Manager II, Capacity and Constraints Management, Google Data Center",
+    "Program Manager III, Process Design and Optimization, Customer Cloud Logistics",
+    "Program Manager II, Supply Chain, Google Cloud",
+    "Program Manager III, Logistics Commercial Management, Cloud Customer Logistics"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -26,10 +26,10 @@
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, Site Reliability Engineering",
-    "Senior Software Engineer",
-    "Senior Software Engineer, Infrastructure, YouTube",
-    "Senior Software Engineer, Engineering Productivity, Google Cloud Business Platform",
-    "Software Engineer III, AI/ML GenAI, Google Workspace"
+    "Technical Program Manager III, Site Reliability Engineering, Google Cloud",
+    "Senior Software Engineer, XProf SOC Architect, Performance",
+    "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure",
+    "Machine Learning Engineer III, Performance",
+    "Senior Software Engineer, AI/ML, Google Cloud Platforms"
   ]
 }
