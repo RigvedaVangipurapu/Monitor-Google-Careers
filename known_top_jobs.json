@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Data Center Technician III",
-    "Software Engineer III, AI/ML, Search",
-    "Senior Account Manager, LCS",
-    "Partner Solutions Engineer, Connected Apps, Search",
-    "Senior Software Engineer, Site Reliability Engineering"
+    "Senior Account Manager, LCS, Retail B2B",
+    "Senior Software Engineer, Infrastructure-Drive Processing",
+    "Senior Software Engineer, AI/ML, Google Labs",
+    "Product Deployment Engineer, gTech Ads, Search",
+    "Product Manager II, YouTube Creator Monetization"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,24 +12,23 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Program Manager III, Logistics Capacity Planning, Cloud Logistics",
-    "Technical Program Manager II, Ads Safety, Google Ads",
-    "Data Center Site Program Manager II",
-    "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Technical Program Manager III, Capacity and Supply Allocation, Google Cloud"
+    "Functional Strategy Generalist III",
+    "Technical Program Manager, Enterprise Network Infrastructure Design",
+    "Technical Program Manager, Datacenter Power Efficiency for ML Capacity",
+    "Program Manager III, Supplier and Materials Management, Google Data Centers",
+    "Program Manager III, Supplier and Materials Management, Data Centers"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
-    "Technical Program Manager I, Data Center Software Integration, Cloud Networking",
     "Strategy and Operations Analyst",
     "Marketing Data Analyst, Global Partnerships",
     "Technical Program Manager I, Data Center Networking, Cloud Network"
   ],
   "google_software_engineer": [
-    "Software Engineer III, AI/ML, Search",
-    "Senior Software Engineer, Site Reliability Engineering",
-    "Senior Software Engineer, AI/ML, Retail Ads",
-    "Software Engineer, Generative Media AI, Apparel ML",
-    "Software Engineer III, Data Infrastructure and Agentic Platforms, Google Ads"
+    "Senior Software Engineer, Infrastructure-Drive Processing",
+    "Senior Software Engineer, AI/ML, Google Labs",
+    "Software Engineer III, AI/ML GenAI + Security",
+    "Software Engineer III, Infrastructure, Google Cloud Security and Privacy",
+    "Software Engineer III, Infrastructure, Google Cloud Platforms"
   ]
 }
