@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Senior Software Engineer, AI/ML, Retail Ads",
-    "Field Sales Representative II, Startups Greenfield, Cloud",
-    "Global Solutions Senior Associate, Cross-Measurement Activation",
-    "Technical Solutions Manager, Real Estate Planning",
-    "Software Engineer, Generative Media AI, Apparel ML"
+    "Data Center Technician III",
+    "Software Engineer III, AI/ML, Search",
+    "Senior Account Manager, LCS",
+    "Partner Solutions Engineer, Connected Apps, Search",
+    "Senior Software Engineer, Site Reliability Engineering"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,11 +12,11 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
+    "Program Manager III, Logistics Capacity Planning, Cloud Logistics",
     "Technical Program Manager II, Ads Safety, Google Ads",
     "Data Center Site Program Manager II",
     "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Technical Program Manager III, Capacity and Supply Allocation, Google Cloud",
-    "Program Manager III, Logistics Capacity Planning, Cloud Logistics"
+    "Technical Program Manager III, Capacity and Supply Allocation, Google Cloud"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -26,10 +26,10 @@
     "Technical Program Manager I, Data Center Networking, Cloud Network"
   ],
   "google_software_engineer": [
+    "Software Engineer III, AI/ML, Search",
+    "Senior Software Engineer, Site Reliability Engineering",
     "Senior Software Engineer, AI/ML, Retail Ads",
     "Software Engineer, Generative Media AI, Apparel ML",
-    "Software Engineer III, Data Infrastructure and Agentic Platforms, Google Ads",
-    "Senior Software Engineer, BigQuery Native Storage",
-    "Technical Program Manager III, Site Reliability Engineering, Google Cloud"
+    "Software Engineer III, Data Infrastructure and Agentic Platforms, Google Ads"
   ]
 }
