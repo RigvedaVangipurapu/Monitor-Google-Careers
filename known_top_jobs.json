@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Technical Program Manager II, Integrated Infrastructure Planning, Google Cloud",
-    "Privacy and Security Technical Assurance, Risk, Compliance and Integrity",
-    "Vendor Operations Manager, Trust and Safety",
-    "Data Center Facilities Technician",
-    "Field Application Engineer, Cloud AI Infrastructure"
+    "Security Software Engineer, Google Cloud",
+    "Senior Data Center Mechanical Engineer",
+    "Forward Deployed Engineer III, Data Cloud, Google Cloud",
+    "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,23 +12,24 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Technical Program Manager II, Integrated Infrastructure Planning, Google Cloud",
-    "Functional Strategy Generalist III",
-    "Technical Program Manager, Enterprise Network Infrastructure Design",
-    "Technical Program Manager, Datacenter Power Efficiency for ML Capacity",
-    "Program Manager III, Supplier and Materials Management, Google Data Centers"
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
+    "Senior Financial Analyst, Supply Chain Finance",
+    "Technical Program Manager III, Data Center",
+    "Technical Program Manager II, Applied AI, Trust and Safety",
+    "Senior Scaled Abuse Analyst, YouTube Trust and Safety"
   ],
   "google_early_analyst": [
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM",
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
     "Strategy and Operations Analyst",
-    "Marketing Data Analyst, Global Partnerships",
-    "Technical Program Manager I, Data Center Networking, Cloud Network"
+    "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
-    "Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
-    "Senior Software Engineer, Full Stack",
-    "Software Engineer III, Site Reliability Engineering",
-    "Software Engineer III, Mobile, Android"
+    "Security Software Engineer, Google Cloud",
+    "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
+    "Senior Software Engineer, BigQuery Workload Management",
+    "Software Engineer III, Infrastructure, Google Distributed Cloud",
+    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI"
   ]
 }
