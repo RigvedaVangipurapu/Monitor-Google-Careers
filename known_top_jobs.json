@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Senior Account Manager, LCS, Retail B2B",
-    "Senior Software Engineer, Infrastructure-Drive Processing",
-    "Senior Software Engineer, AI/ML, Google Labs",
-    "Product Deployment Engineer, gTech Ads, Search",
-    "Product Manager II, YouTube Creator Monetization"
+    "Technical Program Manager II, Integrated Infrastructure Planning, Google Cloud",
+    "Privacy and Security Technical Assurance, Risk, Compliance and Integrity",
+    "Vendor Operations Manager, Trust and Safety",
+    "Data Center Facilities Technician",
+    "Field Application Engineer, Cloud AI Infrastructure"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,11 +12,11 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
+    "Technical Program Manager II, Integrated Infrastructure Planning, Google Cloud",
     "Functional Strategy Generalist III",
     "Technical Program Manager, Enterprise Network Infrastructure Design",
     "Technical Program Manager, Datacenter Power Efficiency for ML Capacity",
-    "Program Manager III, Supplier and Materials Management, Google Data Centers",
-    "Program Manager III, Supplier and Materials Management, Data Centers"
+    "Program Manager III, Supplier and Materials Management, Google Data Centers"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -25,10 +25,10 @@
     "Technical Program Manager I, Data Center Networking, Cloud Network"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, Infrastructure-Drive Processing",
-    "Senior Software Engineer, AI/ML, Google Labs",
-    "Software Engineer III, AI/ML GenAI + Security",
-    "Software Engineer III, Infrastructure, Google Cloud Security and Privacy",
-    "Software Engineer III, Infrastructure, Google Cloud Platforms"
+    "Senior Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
+    "Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
+    "Senior Software Engineer, Full Stack",
+    "Software Engineer III, Site Reliability Engineering",
+    "Software Engineer III, Mobile, Android"
   ]
 }
