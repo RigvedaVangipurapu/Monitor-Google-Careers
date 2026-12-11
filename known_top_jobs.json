@@ -1,35 +1,31 @@
 {
   "google_data": [
-    "Security Software Engineer, Google Cloud",
-    "Senior Data Center Mechanical Engineer",
-    "Forward Deployed Engineer III, Data Cloud, Google Cloud",
-    "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance"
+    "Data Center Facilities Technician",
+    "Technical Program Manager III, Core Services",
+    "Product Manager I",
+    "Business Data Scientist, Platform Journey Analytics and Measurement for Support",
+    "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations"
   ],
   "google_data_engineer": [
+    "Senior Data Engineer, Tech and Data Enablement (English)",
     "Senior Data Engineer, Merchant Shopping",
-    "Senior Data Engineer, RT&amp;S Data Engineering, Tech and Data Enablement (English)",
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
+    "Senior Business Data Scientist, Marketing",
     "Senior Financial Analyst, Supply Chain Finance",
-    "Technical Program Manager III, Data Center",
-    "Technical Program Manager II, Applied AI, Trust and Safety",
-    "Senior Scaled Abuse Analyst, YouTube Trust and Safety"
+    "Senior Scaled Abuse Analyst, YouTube Trust and Safety",
+    "Senior Engineering Analyst, Third Party Data Safety",
+    "Senior Finance Analyst, Cloud Finance Optimization"
   ],
   "google_early_analyst": [
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM",
-    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
-    "Strategy and Operations Analyst",
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Security Software Engineer, Google Cloud",
-    "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
-    "Senior Software Engineer, BigQuery Workload Management",
-    "Software Engineer III, Infrastructure, Google Distributed Cloud",
-    "Senior Software Engineer, AI/ML GenAI, Google Cloud AI"
+    "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
+    "Software Engineer, BigQuery Core Lakehouse",
+    "Senior Software Engineer, Android Formal Verification",
+    "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
+    "Software Engineer, BigQuery Dynamic Query Execution"
   ]
 }
