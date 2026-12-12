@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Data Center Facilities Technician",
-    "Technical Program Manager III, Core Services",
-    "Product Manager I",
-    "Business Data Scientist, Platform Journey Analytics and Measurement for Support",
-    "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations"
+    "Senior Software Engineer, Quantum AI",
+    "Program Manager III, Software Engineering, YouTube",
+    "Account Strategist, Small Business Sales, Google Customer Solutions",
+    "Strategic Partner Development Lead, Android, Telco (Fixed-Term Contract)",
+    "Product Marketing Manager, Acquisitions, Global Ads Marketing"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Tech and Data Enablement (English)",
@@ -12,20 +12,23 @@
     "Data Engineer, gUP Engineering"
   ],
   "google_analyst": [
-    "Senior Business Data Scientist, Marketing",
-    "Senior Financial Analyst, Supply Chain Finance",
-    "Senior Scaled Abuse Analyst, YouTube Trust and Safety",
-    "Senior Engineering Analyst, Third Party Data Safety",
-    "Senior Finance Analyst, Cloud Finance Optimization"
+    "Program Manager III, Software Engineering, YouTube",
+    "Program Manager III, Digital Media Studios, Google Cloud",
+    "Senior Research Engineer, Machine Learning, GeminiApp Personalization",
+    "Technical Program Manager III, Core Services",
+    "Technical Program Manager II, Fabrication, Quantum AI"
   ],
   "google_early_analyst": [
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
+    "Technical Program Manager, Data Center, Risk and Compliance, CSRM",
+    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
-    "Software Engineer, BigQuery Core Lakehouse",
-    "Senior Software Engineer, Android Formal Verification",
-    "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
-    "Software Engineer, BigQuery Dynamic Query Execution"
+    "Senior Software Engineer, Quantum AI",
+    "Senior Software Engineer, Full Stack",
+    "Software Engineer III, Full Stack",
+    "Software Engineer III, Full Stack",
+    "Software Engineer III, Full Stack"
   ]
 }
