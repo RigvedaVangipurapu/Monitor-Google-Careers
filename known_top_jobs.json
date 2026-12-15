@@ -1,33 +1,34 @@
 {
   "google_data": [
-    "Senior Account Manager, Large Customer Sales",
-    "Software Engineer III, Infrastructure, Core",
-    "Data Center Technician II, Third-Party Data Centers",
-    "Logistics Operations Manager",
-    "Data Center Facilities Technician II, Electrical"
+    "Data Center Technician II",
+    "Global Ads Marketing, Growth Marketing Specialist, Media",
+    "Industrial Design CAD Sculptor, Devices and Services",
+    "Senior Privacy Engineer, Privacy Measurement and Analytics",
+    "Security Engineer, Enterprise Infrastructure"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Tech and Data Enablement (English)",
     "Senior Data Engineer, Merchant Shopping"
   ],
   "google_analyst": [
-    "Program Manager III, Logistics Commercial Management, Cloud Customer Logistics",
-    "Program Manager III, Logistics Strategy and Operations, Cloud Customer Logistics",
-    "Business Intelligence Developer II, Google Cloud",
-    "Program Manager II, Inventory Management, Google Data Centers",
-    "Program Manager III, Software Engineering, YouTube"
+    "Technical Program Manager I, Data Center, Google Cloud",
+    "Technical Program Manager, Specialized Infrastructure Security Systems",
+    "Technical Program Manager III, Media Security, Google Data Centers",
+    "Technical Program Manager III, Fiber and Capacity, Google Networking",
+    "Senior Scaled Abuse Analyst, YouTube Traffic Abuse"
   ],
   "google_early_analyst": [
+    "Technical Program Manager I, Data Center, Google Cloud",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM",
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Software Engineer III, Infrastructure, Core",
-    "Senior Software Engineer, Infrastructure, Google Workspace",
-    "Senior Software Engineer, XProf SOC Architect, Performance",
-    "Senior Software Engineer, AI/ML, AI and Infrastructure",
-    "Software Engineer III, Infrastructure, Google Cloud Security and Privacy"
+    "Senior Software Engineer, AI/ML GenAI",
+    "Senior Software Engineer, Full Stack, Google Search",
+    "Senior Product Technology Manager, Cloud Support on Gemini",
+    "Software Engineer, Geo, Computer Vision",
+    "Software Engineer III, Infrastructure, Core"
   ]
 }
