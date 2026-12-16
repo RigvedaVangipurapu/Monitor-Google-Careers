@@ -1,21 +1,21 @@
 {
   "google_data": [
-    "Data Center Technician II",
-    "Global Ads Marketing, Growth Marketing Specialist, Media",
-    "Industrial Design CAD Sculptor, Devices and Services",
-    "Senior Privacy Engineer, Privacy Measurement and Analytics",
-    "Security Engineer, Enterprise Infrastructure"
+    "Data Center Operations Manager",
+    "Product Manager, Agentic Data Serving and Quality",
+    "Trust and Safety AI Ecosystems Analyst",
+    "Associate, Brand Deals Growth Strategy (3P Enablement), YouTube",
+    "Strategy and Operations Senior Associate"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Tech and Data Enablement (English)",
     "Senior Data Engineer, Merchant Shopping"
   ],
   "google_analyst": [
-    "Technical Program Manager I, Data Center, Google Cloud",
-    "Technical Program Manager, Specialized Infrastructure Security Systems",
-    "Technical Program Manager III, Media Security, Google Data Centers",
-    "Technical Program Manager III, Fiber and Capacity, Google Networking",
-    "Senior Scaled Abuse Analyst, YouTube Traffic Abuse"
+    "Trust and Safety AI Ecosystems Analyst",
+    "Program Manager III, Environmental Health and Safety, Technical Infrastructure",
+    "Product Finance and Strategy Analyst",
+    "Technical Program Manager III, Network Deployment Optimization, Cloud Networking",
+    "Financial Analyst II, Marketing Finance"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Data Center, Google Cloud",
@@ -25,10 +25,10 @@
     "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
+    "Software Engineer III, Infrastructure, Google Cloud Data Management",
+    "Software Engineer III, AI/ML, Google Cloud",
+    "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
     "Senior Software Engineer, AI/ML GenAI",
-    "Senior Software Engineer, Full Stack, Google Search",
-    "Senior Product Technology Manager, Cloud Support on Gemini",
-    "Software Engineer, Geo, Computer Vision",
-    "Software Engineer III, Infrastructure, Core"
+    "Senior Software Engineer, Full Stack, Google Search"
   ]
 }
