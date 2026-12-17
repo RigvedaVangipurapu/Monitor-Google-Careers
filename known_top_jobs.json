@@ -1,34 +1,34 @@
 {
   "google_data": [
-    "Contract Specialist, Data Center Ecosystems, Google Cloud",
-    "Product Manager, Agentic Systems",
-    "Senior ASIC Physical Design Engineer",
-    "Manufacturing Quality Engineer, Global Hardware Quality and Reliability",
-    "Network Implementation Engineer, Network Delivery Implementation"
+    "Data Center Facilities Technician, Electrical and Controls",
+    "Enforcement Detection Analyst, YouTube",
+    "Product Finance and Strategy Analyst",
+    "Senior Software Engineer, Embedded Systems/Firmware",
+    "Senior UX Researcher, Retail Ads"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Tech and Data Enablement (English)",
     "Senior Data Engineer, Merchant Shopping"
   ],
   "google_analyst": [
+    "Enforcement Detection Analyst, YouTube",
+    "Product Finance and Strategy Analyst",
     "Business Systems Analyst, Supply Chain Systems",
     "Program Manager, Data Center Real Estate Market Intelligence",
-    "Program Manager II, Automation Equipment Category Management, General Supply Chain",
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
-    "Senior Threat Analyst, Mandiant Custom Intelligence"
+    "Program Manager II, Automation Equipment Category Management, General Supply Chain"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager I, Data Center, Google Cloud",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
-    "Technical Program Manager, Data Center, Risk and Compliance, CSRM",
-    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
+    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
+    "Marketing Data Analyst, Global Partnerships"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, Applied ML Modeling, Google Store/Google Fi",
-    "Senior Software Engineer",
-    "Senior Software Engineer",
-    "Software Engineer III, Full Stack",
-    "Senior Software Engineer"
+    "Senior Software Engineer, Embedded Systems/Firmware",
+    "Software Engineer III, AI/ML GenAI",
+    "Software Engineer III, AI/ML GenAI",
+    "Software Engineer III, Infrastructure, Google Cloud Platforms",
+    "Software Engineer III, AI/Machine Learning, Google Distributed Cloud"
   ]
 }
