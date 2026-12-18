@@ -1,21 +1,20 @@
 {
   "google_data": [
-    "Technical Program Manager II, Core Tech Google Finance",
-    "Financial Analyst, Google One, AI",
-    "Brand Deals Market Activation Lead, Americas",
-    "Technical Program Manager II, Storage Infrastructure Management, Google Cloud",
-    "Senior Account Manager, Financial Services"
+    "Ads Solutions Engineer, gTech Agency and Partner Engineering",
+    "Product Manager, YouTube Creation Platform",
+    "Privacy Engineer, Cloud Applied Privacy Engineering Solutions",
+    "Senior Financial Analyst, Infra AI",
+    "Forward Deployed Engineer III, Generative AI, Google Cloud"
   ],
   "google_data_engineer": [
-    "Senior Data Engineer, Tech and Data Enablement (English)",
-    "Senior Data Engineer, Merchant Shopping"
+    "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
-    "Technical Program Manager II, Core Tech Google Finance",
-    "Financial Analyst, Google One, AI",
-    "Technical Program Manager II, Storage Infrastructure Management, Google Cloud",
-    "Technical Program Manager III, Storage Infrastructure Management, Google Cloud",
-    "Program Manager II"
+    "Senior Financial Analyst, Infra AI",
+    "Senior Network Security Engineer, Google Enterprise Network",
+    "Security Analyst, Observability and Operations, gTech Risk Solutions",
+    "Program Manager III, Environmental Health and Safety, Technical Infrastructure",
+    "Program Manager III, Enterprise Infrastructure Delivery, AI and Infrastructure"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -24,10 +23,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, Embedded Systems/Firmware",
-    "Software Engineer III, AI/ML GenAI",
-    "Software Engineer III, AI/ML GenAI",
-    "Software Engineer III, Infrastructure, Google Cloud Platforms",
-    "Software Engineer III, AI/Machine Learning, Google Distributed Cloud"
+    "Senior Software Engineer, AI/ML, Content Ranking",
+    "Software Engineering, AI/Machine Learning, Ask Advisor Sales",
+    "Senior ML Software Engineer, Search Ads and Ads on Google Experience",
+    "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
+    "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure"
   ]
 }
