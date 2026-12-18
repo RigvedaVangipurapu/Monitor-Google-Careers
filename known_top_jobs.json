@@ -1,20 +1,20 @@
 {
   "google_data": [
-    "Technical Program Manager III, Data Center Design, Cloud Networking",
-    "Program Manager, Regulatory PMO",
-    "Technical Solutions Consultant, gTech Ads Customer Support",
-    "Senior Technical Solutions Consultant AI Data and Tooling",
-    "Platform Customer Engineer, Startups, Google Cloud"
+    "Silicon Architect II",
+    "Senior Software Engineer, AI/ML, Ads Bidding",
+    "Immersive Experience Strategist, Strategic Customer Engagement, Google Cloud",
+    "Stratergy Operations Manager, YouTube Business Special Projects",
+    "Technical Program Manager III, Data Center Design, Cloud Networking"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "Silicon Architect II",
     "Technical Program Manager III, Software Engineering, YouTube",
     "Technical Program Manager III, Data Center Design, Cloud Networking",
     "Program Manager, Regulatory PMO",
-    "Senior Financial Analyst, Infra AI",
-    "Senior Network Security Engineer, Google Enterprise Network"
+    "Senior Financial Analyst, Infra AI"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -23,10 +23,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Senior Software Engineer, AI/ML, Ads Bidding",
     "Senior Software Engineer, AI/ML, Content Ranking",
     "Software Engineering, AI/Machine Learning, Ask Advisor Sales",
     "Senior ML Software Engineer, Search Ads and Ads on Google Experience",
-    "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
-    "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure"
+    "Senior Software Engineer, Infrastructure, Google Cloud Data Management"
   ]
 }
