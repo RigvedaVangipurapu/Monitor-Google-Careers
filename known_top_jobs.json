@@ -1,32 +1,34 @@
 {
   "google_data": [
-    "Senior Technical Threat Investigator, Influence Operations",
-    "Silicon Architect II",
-    "Senior Software Engineer, AI/ML, Ads Bidding",
-    "Immersive Experience Strategist, Strategic Customer Engagement, Google Cloud",
-    "Stratergy Operations Manager, YouTube Business Special Projects"
+    "AI Data Engineer, Professional Services, Google Cloud",
+    "Data Center Facilities Manager",
+    "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
+    "Senior Business Data Analyst, Trust and Safety",
+    "Software Engineer, AI/ML Ops, Google Maps"
   ],
   "google_data_engineer": [
+    "AI Data Engineer, Professional Services, Google Cloud",
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
-    "Senior Technical Threat Investigator, Influence Operations",
-    "Silicon Architect II",
-    "Technical Program Manager III, Software Engineering, YouTube",
+    "Senior Business Data Analyst, Trust and Safety",
     "Technical Program Manager III, Data Center Design, Cloud Networking",
-    "Program Manager, Regulatory PMO"
+    "Program Manager I, Supply Chain, Data Centers",
+    "Senior Technical Threat Investigator, Influence Operations",
+    "Silicon Architect II"
   ],
   "google_early_analyst": [
+    "Program Manager I, Supply Chain, Data Centers",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager I, Data Center, Google Cloud",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
-    "Senior Software Engineer, AI/ML, Ads Bidding",
-    "Senior Software Engineer, AI/ML, Content Ranking",
-    "Software Engineering, AI/Machine Learning, Ask Advisor Sales",
-    "Senior ML Software Engineer, Search Ads and Ads on Google Experience",
-    "Senior Software Engineer, Infrastructure, Google Cloud Data Management"
+    "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
+    "Software Engineer, AI/ML Ops, Google Maps",
+    "Software Engineer, AI/Machine Learning, Geo Data Quality",
+    "Software Engineer, TPU Compiler Backend",
+    "Senior Software Engineer, AI/ML, Ads Bidding"
   ]
 }
