@@ -1,21 +1,21 @@
 {
   "google_data": [
-    "Software Engineer, Generative Media AI, Apparel ML",
-    "Silicon Architect",
-    "Software Engineer III, AI/ML GenAI, Google Cloud AI",
-    "Product Manager II, YouTube Ads Planning",
-    "Senior Software Engineer, Infrastructure, Google Cloud Platforms"
+    "Financial Analyst, Google One, AI",
+    "Software Engineer III, Home Infrastructure",
+    "Product Strategy and Operations, YouTube",
+    "Senior ASIC Cloud Design Verification Engineer",
+    "Software Engineer, Generative Media AI, Apparel ML"
   ],
   "google_data_engineer": [
     "AI Data Engineer, Professional Services, Google Cloud",
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "Financial Analyst, Google One, AI",
     "Silicon Architect",
     "Data Center Site Program Manager III",
     "Program Manager II, Supply and Materials Planning, Cloud Supply Chain",
-    "Program Manager II, Equipment Supply Planning, Google Data Centers",
-    "Senior Business Data Analyst, Trust and Safety"
+    "Program Manager II, Equipment Supply Planning, Google Data Centers"
   ],
   "google_early_analyst": [
     "Program Manager I, Supply Chain, Data Centers",
@@ -25,10 +25,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Software Engineer III, Home Infrastructure",
     "Software Engineer, Generative Media AI, Apparel ML",
     "Software Engineer III, AI/ML GenAI, Google Cloud AI",
     "Senior Software Engineer, Infrastructure, Google Cloud Platforms",
-    "Software Engineer, Control Plane",
-    "Senior Software Engineer, Frontend/Fullstack, GenAI, Agentic Automations, Connect Sales AI Platform"
+    "Software Engineer, Control Plane"
   ]
 }
