@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Commercial Strategy and Pricing Lead, Sellside Product GTM",
-    "Software Engineer, Search Decision Model Infrastructure",
-    "Senior Software Engineer, AI/ML Infrastructure, Ads Safety",
-    "Technical Program Manager III, ML Capacity and Allocation Planning, AI and Infrastructure",
-    "Technical Program Manager, Google Public Sector Services, National Security"
+    "Optical Transport Senior Network Implementation Engineer (English)",
+    "Global Ads Marketing, Growth Marketing Specialist, Media",
+    "Senior Technical Solutions Consultant AI Data and Tooling",
+    "Cloud Vulnerability Response Security Engineer",
+    "Senior Silicon Validation Engineer, Google Cloud"
   ],
   "google_data_engineer": [
     "AI Data Engineer, Professional Services, Google Cloud",
@@ -18,17 +18,16 @@
     "Silicon Architect"
   ],
   "google_early_analyst": [
-    "Program Manager I, Supply Chain, Data Centers",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager I, Data Center, Google Cloud",
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Software Engineer, Full Stack, Flow",
     "Software Engineer, Search Decision Model Infrastructure",
     "Senior Software Engineer, AI/ML Infrastructure, Ads Safety",
     "Software Engineer III, Home Infrastructure",
-    "Software Engineer, Generative Media AI, Apparel ML",
-    "Software Engineer III, AI/ML GenAI, Google Cloud AI"
+    "Software Engineer, Generative Media AI, Apparel ML"
   ]
 }
