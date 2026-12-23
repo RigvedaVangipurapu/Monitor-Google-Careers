@@ -1,21 +1,21 @@
 {
   "google_data": [
-    "Technical Program Manager II, Data Centers, Google Cloud",
-    "Senior Research Data Scientist, Search Ads Agentic",
-    "Silicon Architect",
-    "Software Engineer III, AI/ML, Google Cloud",
-    "Software Engineer III, AI/ML, YouTube"
+    "Program Manager III, Product Manufacturing and Operations, AI and Infrastructure",
+    "Network Operations Engineer, Optical",
+    "Data Center Facilities Technician II, Controls",
+    "Product Manager I, YouTube Live Interactivity",
+    "Policy Enforcement Manager, Child Safety, YouTube Trust and Safety"
   ],
   "google_data_engineer": [
     "AI Data Engineer, Professional Services, Google Cloud",
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "Program Manager III, Product Manufacturing and Operations, AI and Infrastructure",
+    "Technical Program Manager II, Enterprise Infrastructure, Cloud Networking",
+    "Financial Analyst, Google Customer Solution",
     "Technical Program Manager II, Data Centers, Google Cloud",
-    "Silicon Architect",
-    "Technical Program Manager III, ML Capacity and Allocation Planning, AI and Infrastructure",
-    "Technical Program Manager, Google Public Sector Services, National Security",
-    "Technical Program Manager III, Data Center Infrastructure 3PDC Quality"
+    "Silicon Architect"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -24,10 +24,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Software Engineer III, Infrastructure",
+    "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
     "Software Engineer III, AI/ML, Google Cloud",
     "Software Engineer III, AI/ML, YouTube",
-    "Software Engineer III, Infrastructure, Google Cloud Platforms",
-    "Software Engineer, Full Stack, Flow",
-    "Software Engineer, Search Decision Model Infrastructure"
+    "Software Engineer III, Infrastructure, Google Cloud Platforms"
   ]
 }
