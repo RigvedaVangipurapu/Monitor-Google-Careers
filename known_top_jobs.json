@@ -1,10 +1,10 @@
 {
   "google_data": [
+    "Senior Software Engineer, Infrastructure, AI and Infrastructure",
+    "Technical Program Manager II, Global Network Solutions, Google Cloud",
+    "Senior CPU Silicon Power Lab Engineer",
     "Platform Customer Engineer, Startups, Google Cloud",
-    "Platform Customer Engineer, Startups, Google Cloud",
-    "Strategy Operations Manager, YouTube Business Special Projects",
-    "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
-    "Cloud Platforms and Infrastructure Engineer, PSO NorthAm"
+    "Platform Customer Engineer, Startups, Google Cloud"
   ],
   "google_data_engineer": [
     "Senior Data Engineer, Merchant Shopping",
@@ -12,11 +12,11 @@
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "Technical Program Manager II, Global Network Solutions, Google Cloud",
     "Technical Program Manager, Google Public Sector",
     "Technical Program Manager, Edge Capacity",
     "Financial Analyst, Android Partnerships",
-    "Technical Program Manager III, Change Governance, Google Data Centers",
-    "Product Finance and Strategy Analyst"
+    "Technical Program Manager III, Change Governance, Google Data Centers"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -25,10 +25,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Senior Software Engineer, Infrastructure, AI and Infrastructure",
     "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
     "Software Engineer, BigQuery Workload Management",
     "Software Engineer III, Infrastructure, Platforms Infrastructure Engineering",
-    "Senior Software Engineer, Infrastructure",
-    "Software Engineer III, Infrastructure"
+    "Senior Software Engineer, Infrastructure"
   ]
 }
