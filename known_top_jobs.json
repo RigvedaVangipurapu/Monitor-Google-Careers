@@ -1,22 +1,24 @@
 {
   "google_data": [
-    "Product Deployment Engineer, gTech Ads LCS",
-    "Technical Program Manager III, Hardware NPI, Cloud AI Systems",
-    "Financial Analyst, Pixel Ecosystem Product Finance",
-    "Senior Test Engineer, CMOS Backplane, Raxium",
-    "TPU RTL Design Engineer"
+    "Finance Analyst, Android Commercial Agreements",
+    "Senior Account Manager, LCS, Retail",
+    "Cloud Platforms and Infrastructure Engineer, NorthAm",
+    "Data Engineer, Users and Products Engineering",
+    "Platform Customer Engineer Startups, Google Cloud"
   ],
   "google_data_engineer": [
+    "Data Engineer, Users and Products Engineering",
+    "Data Engineer, Users and Products Engineering",
     "Senior Data Engineer, Merchant Shopping",
     "AI Data Engineer, Professional Services, Google Cloud",
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
-    "Technical Program Manager II, Charging, Pixel",
-    "Technical Program Manager III, Hardware NPI, Cloud AI Systems",
-    "Financial Analyst, Pixel Ecosystem Product Finance",
-    "Senior Test Engineer, CMOS Backplane, Raxium",
-    "Transaction Tax Analyst"
+    "Finance Analyst, Android Commercial Agreements",
+    "Technical Program Manager, Solar Integration",
+    "Technical Program Manager, BESS Engineering",
+    "Technical Program Manager III, Enterprise Infrastructure Delivery, AI and Infrastructure",
+    "Program Manager III, Network Demand Planning, AI and Infrastructure"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -25,10 +27,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Senior Software Engineer, Infrastructure, Cloud Bigtable",
     "Senior Software Engineer, Infrastructure, AI and Infrastructure",
     "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
     "Software Engineer, BigQuery Workload Management",
-    "Software Engineer III, Infrastructure, Platforms Infrastructure Engineering",
-    "Senior Software Engineer, Infrastructure"
+    "Software Engineer III, Infrastructure, Platforms Infrastructure Engineering"
   ]
 }
