@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Associate Principal Launch Governance Analyst, Frontier Safety",
-    "Data Center Technician III, Deployment Support",
-    "Marketing Category Strategist, Media and Sponsorships",
-    "Product Manager I, Infrastructure, Google Cloud",
-    "Compliance Operations Program Manager, Risk, Compliance and Integrity"
+    "Programmatic Account Manager, Retail, Large Customer Sales",
+    "Senior SoC DFT Engineer, Google Cloud",
+    "Platform Customer Engineer SMB, Google Cloud",
+    "Senior Software Engineer, AI/ML, AI and Infrastructure",
+    "Program Manager II, Infrastructure"
   ],
   "google_data_engineer": [
     "Data Engineer, Users and Products Engineering",
@@ -14,11 +14,11 @@
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "Program Manager II, Infrastructure",
     "Associate Principal Launch Governance Analyst, Frontier Safety",
     "Technical Program Manager II, Machine Learning, Google Cloud",
-    "Technical Program Manager II, Data Center, Google Cloud",
     "Finance Analyst, Android Commercial Agreements",
-    "Technical Program Manager, Solar Integration"
+    "Technical Program Manager, BESS Engineering"
   ],
   "google_early_analyst": [
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance",
@@ -27,10 +27,10 @@
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking"
   ],
   "google_software_engineer": [
+    "Senior Software Engineer, AI/ML, AI and Infrastructure",
     "Compliance Operations Program Manager, Risk, Compliance and Integrity",
     "Senior Software Engineer, Infrastructure, Cloud Bigtable",
     "Senior Software Engineer, Infrastructure, AI and Infrastructure",
-    "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
-    "Software Engineer, BigQuery Workload Management"
+    "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization"
   ]
 }
