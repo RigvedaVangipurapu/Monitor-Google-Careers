@@ -1,10 +1,10 @@
 {
   "google_data": [
-    "Senior UX Researcher, Android for Auto",
-    "Senior Solutions Consultant, Content Operations",
-    "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
-    "Technical Program Manager III, Long Haul Planning, Cloud Networking",
-    "Product Solutions Engineer, Health and Home"
+    "AI CE Strategy and Operations Lead, Google Cloud",
+    "Data Cloud Sales Specialist II, Google Cloud",
+    "Solutions Consultant, Google One",
+    "Strategy and Operations Lead, gTech Strategy and Operations",
+    "Technical Program Manager III, Data Analytics and Operations, Cloud Networking"
   ],
   "google_data_engineer": [
     "Data Engineer, Users and Products Engineering",
@@ -14,11 +14,11 @@
     "Senior Data Engineer, Tech and Data Enablement (English)"
   ],
   "google_analyst": [
+    "AI CE Strategy and Operations Lead, Google Cloud",
+    "Technical Program Manager III, Data Analytics and Operations, Cloud Networking",
+    "Program Manager II, Compliance, Change Management and Learning Programs Adoption Lead, Google Cloud",
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
-    "Technical Program Manager III, Long Haul Planning, Cloud Networking",
-    "Technical Program Manager II, Fiber Construction, Cloud Networking",
-    "Technical Program Manager II, Cloud and Third-Party Platform Security",
-    "Program Manager II, Infrastructure"
+    "Technical Program Manager III, Long Haul Planning, Cloud Networking"
   ],
   "google_early_analyst": [
     "Technical Program Manager I, Colocation Infrastructure, Cloud Networking",
@@ -27,10 +27,10 @@
     "Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance"
   ],
   "google_software_engineer": [
+    "Software Engineer III, Site Reliability Engineering",
     "Senior Software Engineer, AI/ML GenAI",
     "Senior Software Engineer, AI/ML, AI and Infrastructure",
     "Compliance Operations Program Manager, Risk, Compliance and Integrity",
-    "Senior Software Engineer, Infrastructure, Cloud Bigtable",
-    "Senior Software Engineer, Infrastructure, AI and Infrastructure"
+    "Senior Software Engineer, Infrastructure, Cloud Bigtable"
   ]
 }
